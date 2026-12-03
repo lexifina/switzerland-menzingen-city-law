@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T06:36:00Z",
+ "generated": "2026-12-03T06:25:52Z",
  "latest": {
   "lexwork-menzingen-city|switzerland/zug/menzingen/acts": {
    "attempt": 1,
@@ -23,14 +23,14 @@
     "repo": 42,
     "source_in_scope": 42
    },
-   "check_id": "ch-lexwork-menzingen-city-20261202T063016Z",
+   "check_id": "ch-lexwork-menzingen-city-20261203T062010Z",
    "commits": null,
    "corpus": "switzerland/zug/menzingen/acts",
    "error": null,
-   "finished": "2026-12-02T06:30:35Z",
+   "finished": "2026-12-03T06:20:29Z",
    "flags": [
     {
-     "detail": "1 of 8 texts differ from the source",
+     "detail": "1 of 7 texts differ from the source",
      "flag": "verify-differ"
     }
    ],
@@ -52,7 +52,7 @@
    },
    "snapshot": "42 entries, 42 in force (menzingen.tlex.ch)",
    "source": "lexwork-menzingen-city",
-   "started": "2026-12-02T06:30:16Z",
+   "started": "2026-12-03T06:20:10Z",
    "unexplained": 0,
    "update": {
     "left_for_next_check": 0,
@@ -75,7 +75,7 @@
     "not_compared_why": null,
     "ok": false,
     "swept": 7,
-    "versions_checked": 8,
+    "versions_checked": 7,
     "versions_differ": 1
    }
   }
