@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T06:28:47Z",
+ "generated": "2026-12-08T06:32:46Z",
  "latest": {
   "lexwork-menzingen-city|switzerland/zug/menzingen/acts": {
    "attempt": 1,
@@ -23,18 +23,18 @@
     "repo": 42,
     "source_in_scope": 42
    },
-   "check_id": "ch-lexwork-menzingen-city-20261207T062226Z",
+   "check_id": "ch-lexwork-menzingen-city-20261208T062716Z",
    "commits": null,
    "corpus": "switzerland/zug/menzingen/acts",
    "error": null,
-   "finished": "2026-12-07T06:22:45Z",
+   "finished": "2026-12-08T06:27:36Z",
    "flags": [
     {
      "detail": "1 of 7 texts differ from the source",
      "flag": "verify-differ"
     }
    ],
-   "gap": 1,
+   "gap": 0,
    "note": "menzingen.tlex.ch: index of 42 acts (42 in force); held 42; 0 in force and in scope not held yet, 0 out of scope (land-use plans, concessions, directives, forms: as the builder), 0 published only as PDF; 7 held acts compared with the collection this check (every one within 7 days); 0 candidate acts read",
    "outcome": "no-change",
    "published": {
@@ -52,7 +52,7 @@
    },
    "snapshot": "42 entries, 42 in force (menzingen.tlex.ch)",
    "source": "lexwork-menzingen-city",
-   "started": "2026-12-07T06:22:26Z",
+   "started": "2026-12-08T06:27:16Z",
    "unexplained": 0,
    "update": {
     "left_for_next_check": 0,
