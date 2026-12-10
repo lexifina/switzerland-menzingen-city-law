@@ -6,18 +6,19 @@
 
 Wie global-law jedes Land beobachtet: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). Diese Seite zeigt dasselbe nur für Menzingen: jedes Lesen einer amtlichen Quelle, wann, und was daraus folgte (Vorschriften hinzugefügt, geändert und entfernt). Maschinenlesbar in [data/checks/](../data/checks/) (JSON Lines, Schema `lexifina-check/1`), in `git log` als Commits mit `Kind: check` und Monat für Monat in [checks/](checks/).
 
-**Letzte Prüfung:** 2026-12-09 16:18 UTC, Menzingen: Systematische Sammlung (menzingen.tlex.ch): 16 Adressen gelesen; 0 hinzugefügt, 0 geändert, 0 entfernt; keine Änderung; 1 nicht veröffentlicht, davon 0 ohne Grund. Hinweise: `verify-differ`.
+**Letzte Prüfung:** 2026-12-10 00:50 UTC, Menzingen: Systematische Sammlung (menzingen.tlex.ch): 15 Adressen gelesen; 0 hinzugefügt, 0 geändert, 0 entfernt; keine Änderung; 0 nicht veröffentlicht, davon 0 ohne Grund. Hinweise: `verify-differ`.
 
 ## Quellen
 
 | Quelle | Ordner | Wie oft | Letzte erfolgreiche Prüfung | Letztes Ergebnis | Stand |
 | --- | --- | --- | --- | --- | --- |
-| [Menzingen: Systematische Sammlung (menzingen.tlex.ch)](https://menzingen.tlex.ch/) | `<act>/` | täglich | 2026-12-09 16:18 UTC | keine Änderung | beobachtet |
+| [Menzingen: Systematische Sammlung (menzingen.tlex.ch)](https://menzingen.tlex.ch/) | `<act>/` | täglich | 2026-12-10 00:50 UTC | keine Änderung | beobachtet |
 
 ## Die letzten 30 Tage
 
 | Beginn (UTC) | Quelle | Gelesen | Hinzugefügt | Geändert | Entfernt | Nicht veröffentlicht (ohne Grund) | Ergebnis | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-10 00:49](checks/2026-12.md#ch-lexwork-menzingen-city-20261210t004954z) | lexwork-menzingen-city | 15 | 0 | 0 | 0 | 0 (0) | keine Änderung `verify-differ` | — |
 | [2026-12-09 16:18](checks/2026-12.md#ch-lexwork-menzingen-city-20261209t161840z) | lexwork-menzingen-city | 16 | 0 | 0 | 0 | 1 (0) | keine Änderung `verify-differ` | — |
 | [2026-12-08 06:27](checks/2026-12.md#ch-lexwork-menzingen-city-20261208t062716z) | lexwork-menzingen-city | 15 | 0 | 0 | 0 | 0 (0) | keine Änderung `verify-differ` | — |
 | [2026-12-07 06:22](checks/2026-12.md#ch-lexwork-menzingen-city-20261207t062226z) | lexwork-menzingen-city | 15 | 0 | 0 | 0 | 1 (0) | keine Änderung `verify-differ` | — |
