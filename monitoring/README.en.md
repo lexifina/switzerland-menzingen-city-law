@@ -6,7 +6,7 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Menzingen only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-12-11 15:07 UTC, Menzingen: systematic collection (menzingen.tlex.ch): 0 addresses read; 0 added, 0 changed, 0 removed; the check failed; 0 not published, 0 of them with no reason.
+**Last check:** 2026-12-12 15:07 UTC, Menzingen: systematic collection (menzingen.tlex.ch): 0 addresses read; 0 added, 0 changed, 0 removed; the check failed; 0 not published, 0 of them with no reason.
 
 ## Sources
 
@@ -18,6 +18,15 @@ How global-law monitors every country: [global-law monitoring/](https://github.c
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-12 15:07](checks/2026-12.md#ch-lexwork-menzingen-city-20261212t150704z) | lexwork-menzingen-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-12 14:07](checks/2026-12.md#ch-lexwork-menzingen-city-20261212t140707z) | lexwork-menzingen-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-12 13:07](checks/2026-12.md#ch-lexwork-menzingen-city-20261212t130711z) | lexwork-menzingen-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-12 12:07](checks/2026-12.md#ch-lexwork-menzingen-city-20261212t120707z) | lexwork-menzingen-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-12 11:07](checks/2026-12.md#ch-lexwork-menzingen-city-20261212t110714z) | lexwork-menzingen-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-12 10:07](checks/2026-12.md#ch-lexwork-menzingen-city-20261212t100710z) | lexwork-menzingen-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-12 09:07](checks/2026-12.md#ch-lexwork-menzingen-city-20261212t090705z) | lexwork-menzingen-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-12 08:07](checks/2026-12.md#ch-lexwork-menzingen-city-20261212t080714z) | lexwork-menzingen-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-12 05:29](checks/2026-12.md#ch-lexwork-menzingen-city-20261212t052938z) | lexwork-menzingen-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-11 15:07](checks/2026-12.md#ch-lexwork-menzingen-city-20261211t150709z) | lexwork-menzingen-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-11 14:07](checks/2026-12.md#ch-lexwork-menzingen-city-20261211t140726z) | lexwork-menzingen-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-11 13:07](checks/2026-12.md#ch-lexwork-menzingen-city-20261211t130734z) | lexwork-menzingen-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
