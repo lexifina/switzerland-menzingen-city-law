@@ -6,7 +6,7 @@
 
 Wie global-law jedes Land beobachtet: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). Diese Seite zeigt dasselbe nur für Menzingen: jedes Lesen einer amtlichen Quelle, wann, und was daraus folgte (Vorschriften hinzugefügt, geändert und entfernt). Maschinenlesbar in [data/checks/](../data/checks/) (JSON Lines, Schema `lexifina-check/1`), in `git log` als Commits mit `Kind: check` und Monat für Monat in [checks/](checks/).
 
-**Letzte Prüfung:** 2026-12-13 15:07 UTC, Menzingen: Systematische Sammlung (menzingen.tlex.ch): 0 Adressen gelesen; 0 hinzugefügt, 0 geändert, 0 entfernt; die Prüfung ist fehlgeschlagen; 0 nicht veröffentlicht, davon 0 ohne Grund.
+**Letzte Prüfung:** 2026-12-14 15:07 UTC, Menzingen: Systematische Sammlung (menzingen.tlex.ch): 0 Adressen gelesen; 0 hinzugefügt, 0 geändert, 0 entfernt; die Prüfung ist fehlgeschlagen; 0 nicht veröffentlicht, davon 0 ohne Grund.
 
 ## Quellen
 
@@ -18,6 +18,15 @@ Wie global-law jedes Land beobachtet: [global-law monitoring/](https://github.co
 
 | Beginn (UTC) | Quelle | Gelesen | Hinzugefügt | Geändert | Entfernt | Nicht veröffentlicht (ohne Grund) | Ergebnis | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-14 15:07](checks/2026-12.md#ch-lexwork-menzingen-city-20261214t150745z) | lexwork-menzingen-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-14 14:07](checks/2026-12.md#ch-lexwork-menzingen-city-20261214t140733z) | lexwork-menzingen-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-14 13:07](checks/2026-12.md#ch-lexwork-menzingen-city-20261214t130727z) | lexwork-menzingen-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-14 12:07](checks/2026-12.md#ch-lexwork-menzingen-city-20261214t120750z) | lexwork-menzingen-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-14 11:07](checks/2026-12.md#ch-lexwork-menzingen-city-20261214t110738z) | lexwork-menzingen-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-14 10:37](checks/2026-12.md#ch-lexwork-menzingen-city-20261214t103707z) | lexwork-menzingen-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-14 09:07](checks/2026-12.md#ch-lexwork-menzingen-city-20261214t090730z) | lexwork-menzingen-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-14 08:07](checks/2026-12.md#ch-lexwork-menzingen-city-20261214t080713z) | lexwork-menzingen-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-14 05:26](checks/2026-12.md#ch-lexwork-menzingen-city-20261214t052625z) | lexwork-menzingen-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
 | [2026-12-13 15:07](checks/2026-12.md#ch-lexwork-menzingen-city-20261213t150726z) | lexwork-menzingen-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
 | [2026-12-13 14:07](checks/2026-12.md#ch-lexwork-menzingen-city-20261213t140719z) | lexwork-menzingen-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
 | [2026-12-13 13:07](checks/2026-12.md#ch-lexwork-menzingen-city-20261213t130726z) | lexwork-menzingen-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
