@@ -14,47 +14,47 @@ The text is in German, exactly as the municipality publishes it.
 
 | Folder | Act | Versions | History |
 | --- | --- | ---: | --- |
-| `1-1-1/` | Gemeindeordnung (SRS 1.1-1) | 1 | as enacted, 12 February 2020 |
-| `1-2-1/` | Benutzungsordnung für das Archiv (SRS 1.2-1) | 1 | as enacted, 1 January 2012 |
-| `1-2-2/` | Benutzerrichtlinie für die Ortseingangstafeln (SRS 1.2-2) | 1 | as enacted, 10 April 2000 |
-| `1-4-1/` | Richtlinie für das Aufstellen von Wahl- und Abstimmungsplakaten (SRS 1.4-1) | 1 | as enacted, 1 January 2022 |
-| `1-6-1-delegations-und-kompetenzverordnung/` | Verordnung über die Delegation von Kompetenzen des Gemeinderates an seine Mitglieder und die Verwaltung (SRS 1.6-1) | 1 | as enacted, 1 January 2025 |
-| `1-6-2-delegationsbeschluss/` | Beschluss über die Subdelegation von Entscheidungsbefugnissen der einzelnen Gemeinderatsmitglieder an die ihnen unterstellte Abteilung (SRS 1.6-2) | 1 | as enacted, 1 January 2025 |
-| `1-7-1-bpr/` | Behörden- und Personalreglement (SRS 1.7-1) | 1 | as enacted, 1 January 2024 |
-| `1-7-1-1/` | Personalverordnung (SRS 1.7-1.1) | 1 | one version (the oldest available), 1 January 2025 |
-| `2-1-1/` | Verordnung über die Gebühren im Beurkundungswesen (SRS 2.1-1) | 1 | as enacted, 1 January 2014 |
-| `4-1-1/` | Reglement über die familienergänzende Betreuung von Kindern (SRS 4.1-1) | 1 | as enacted, 1 January 2016 |
-| `4-2-2/` | Reglement Schulzahnarzt-Dienst (SRS 4.2-2) | 1 | as enacted, 1 August 2021 |
-| `4-2-2-1/` | Verordnung zum Reglement Schulzahnarzt-Dienst (SRS 4.2-2.1) | 1 | as enacted, 1 August 2021 |
-| `4-2-3/` | Richtlinien Schulbus (SRS 4.2-3) | 1 | as enacted, 25 June 2018 |
-| `4-3-2/` | Zusammenarbeitsvertrag betreffend Musikschulen Menzingen und Neuheim (SRS 4.3-2) | 1 | as enacted, 1 January 2024 |
-| `4-3-2-1/` | Ausführungsbestimmungen zum Zusammenarbeitsvertrag zwischen den Musikschulen Menzingen und Neuheim (SRS 4.3-2.1) | 1 | as enacted, 1 January 2024 |
-| `4-3-2-2/` | Tarifordnung zum Zusammenarbeitsvertrag zwischen den Musikschulen Menzingen und Neuheim (SRS 4.3-2.2) | 1 | as enacted, 1 August 2024 |
-| `4-3-3/` | Richtlinien zur Änderung der Unterrichtsdauer (SRS 4.3-3) | 1 | as enacted, 16 May 2011 |
-| `4-7-1/` | Richtlinie für Ehrungen von Einzelpersonen, Vereinen, Firmen und Institutionen in Menzingen (SRS 4.7-1) | 1 | as enacted, 1 October 2018 |
-| `4-8-1/` | Richtlinie zur Förderung der gemeindlichen Vereine (SRS 4.8-1) | 1 | as enacted, 1 January 2020 |
-| `5-1-1/` | Verordnung über die Lärmbekämpfung (SRS 5.1-1) | 1 | as enacted, 29 June 1972 |
-| `5-5-1/` | Feuerwehr-Reglement (SRS 5.5-1) | 1 | as enacted, 1 January 1997 |
-| `6-4-1/` | Verordnung zum Mahnwesen von Gebühren und Auslagen (SRS 6.4-1) | 1 | as enacted, 1 January 2019 |
-| `6-5-1/` | Richtlinie für die Vergabe der In- und Auslandhilfe (SRS 6.5-1) | 1 | as enacted, 1 September 2022 |
-| `6-6-1/` | Benützungsreglement Mehrzweckraum Eu (SRS 6.6-1) | 1 | as enacted, 20 October 2015 |
-| `6-6-2/` | Benützungsreglement Sporthalle Ochsenmatt (SRS 6.6-2) | 1 | as enacted, 17 November 2003 |
-| `6-6-3/` | Benützungsreglement Zentrum Schützenmatt (SRS 6.6-3) | 1 | one version (the oldest available), 30 January 2012 |
-| `6-6-4/` | Verordnung zur Benützung Mehrzweckraum Finstersee (SRS 6.6-4) | 1 | as enacted, 19 June 2023 |
-| `6-6-5/` | Verordnung zur Benützung des Spritzenhüslis (SRS 6.6-5) | 1 | as enacted, 1 January 2023 |
-| `7-1-1/` | Bauordnung (SRS 7.1-1) | 1 | as enacted, 5 April 2017 |
-| `7-1-2/` | Parkplatzreglement (SRS 7.1-2) | 1 | as enacted, 1 January 1999 |
-| `7-4-3-1/` | Abwasserreglement (SRS 7.4.3-1) | 1 | as enacted, 1 January 2003 |
-| `7-6-1-strassenreglement/` | Reglement über Strassen und Wege (SRS 7.6-1) | 1 | as enacted, 15 January 2009 |
-| `7-7-1/` | Reglement betreffend das Dauerparkieren auf gemeindlichen Strassen und Plätzen (SRS 7.7-1) | 1 | as enacted, 19 June 1978 |
-| `8-1-1/` | Verordnung zum Reglement über die familienergänzende Kinderbetreuung (SRS 8.1-1) | 1 | as enacted, 1 August 2026 |
-| `8-1-2-kinderbetreuungsreglement/` | Reglement über die familienergänzende Kinderbetreuung (SRS 8.1-2) | 1 | as enacted, 1 January 2026 |
-| `8-1-3/` | Verordnung über die Beiträge an ungedeckte Aufenthaltskosten in der Langzeitpflege (SRS 8.1-3) | 1 | as enacted, 1 January 2026 |
-| `8-2-1/` | Bestattungs- und Friedhofreglement (SRS 8.2-1) | 1 | as enacted, 1 January 2026 |
-| `8-2-2/` | Verordnung zum Bestattungs- und Friedhofreglement (SRS 8.2-2) | 1 | as enacted, 1 January 2026 |
-| `8-3-1/` | Reglement über das Halten von Hunden und die Erhebung der Hundesteuer (SRS 8.3-1) | 1 | as enacted, 1 January 2025 |
-| `9-4-1/` | Reglement zur Erhebung einer Beherbergungsabgabe (SRS 9.4-1) | 1 | as enacted, 1 January 2015 |
-| `9-5-1/` | Festlegung der Freinächte (SRS 9.5-1) | 1 | as enacted, 25 October 2004 |
+| `1/1-1-1/` | Gemeindeordnung (SRS 1.1-1) | 1 | as enacted, 12 February 2020 |
+| `1/1-2-1/` | Benutzungsordnung für das Archiv (SRS 1.2-1) | 1 | as enacted, 1 January 2012 |
+| `1/1-2-2/` | Benutzerrichtlinie für die Ortseingangstafeln (SRS 1.2-2) | 1 | as enacted, 10 April 2000 |
+| `1/1-4-1/` | Richtlinie für das Aufstellen von Wahl- und Abstimmungsplakaten (SRS 1.4-1) | 1 | as enacted, 1 January 2022 |
+| `1/1-6-1-delegations-und-kompetenzverordnung/` | Verordnung über die Delegation von Kompetenzen des Gemeinderates an seine Mitglieder und die Verwaltung (SRS 1.6-1) | 1 | as enacted, 1 January 2025 |
+| `1/1-6-2-delegationsbeschluss/` | Beschluss über die Subdelegation von Entscheidungsbefugnissen der einzelnen Gemeinderatsmitglieder an die ihnen unterstellte Abteilung (SRS 1.6-2) | 1 | as enacted, 1 January 2025 |
+| `1/1-7-1-bpr/` | Behörden- und Personalreglement (SRS 1.7-1) | 1 | as enacted, 1 January 2024 |
+| `1/1-7-1-1/` | Personalverordnung (SRS 1.7-1.1) | 1 | one version (the oldest available), 1 January 2025 |
+| `2/2-1-1/` | Verordnung über die Gebühren im Beurkundungswesen (SRS 2.1-1) | 1 | as enacted, 1 January 2014 |
+| `4/4-1-1/` | Reglement über die familienergänzende Betreuung von Kindern (SRS 4.1-1) | 1 | as enacted, 1 January 2016 |
+| `4/4-2-2/` | Reglement Schulzahnarzt-Dienst (SRS 4.2-2) | 1 | as enacted, 1 August 2021 |
+| `4/4-2-2-1/` | Verordnung zum Reglement Schulzahnarzt-Dienst (SRS 4.2-2.1) | 1 | as enacted, 1 August 2021 |
+| `4/4-2-3/` | Richtlinien Schulbus (SRS 4.2-3) | 1 | as enacted, 25 June 2018 |
+| `4/4-3-2/` | Zusammenarbeitsvertrag betreffend Musikschulen Menzingen und Neuheim (SRS 4.3-2) | 1 | as enacted, 1 January 2024 |
+| `4/4-3-2-1/` | Ausführungsbestimmungen zum Zusammenarbeitsvertrag zwischen den Musikschulen Menzingen und Neuheim (SRS 4.3-2.1) | 1 | as enacted, 1 January 2024 |
+| `4/4-3-2-2/` | Tarifordnung zum Zusammenarbeitsvertrag zwischen den Musikschulen Menzingen und Neuheim (SRS 4.3-2.2) | 1 | as enacted, 1 August 2024 |
+| `4/4-3-3/` | Richtlinien zur Änderung der Unterrichtsdauer (SRS 4.3-3) | 1 | as enacted, 16 May 2011 |
+| `4/4-7-1/` | Richtlinie für Ehrungen von Einzelpersonen, Vereinen, Firmen und Institutionen in Menzingen (SRS 4.7-1) | 1 | as enacted, 1 October 2018 |
+| `4/4-8-1/` | Richtlinie zur Förderung der gemeindlichen Vereine (SRS 4.8-1) | 1 | as enacted, 1 January 2020 |
+| `5/5-1-1/` | Verordnung über die Lärmbekämpfung (SRS 5.1-1) | 1 | as enacted, 29 June 1972 |
+| `5/5-5-1/` | Feuerwehr-Reglement (SRS 5.5-1) | 1 | as enacted, 1 January 1997 |
+| `6/6-4-1/` | Verordnung zum Mahnwesen von Gebühren und Auslagen (SRS 6.4-1) | 1 | as enacted, 1 January 2019 |
+| `6/6-5-1/` | Richtlinie für die Vergabe der In- und Auslandhilfe (SRS 6.5-1) | 1 | as enacted, 1 September 2022 |
+| `6/6-6-1/` | Benützungsreglement Mehrzweckraum Eu (SRS 6.6-1) | 1 | as enacted, 20 October 2015 |
+| `6/6-6-2/` | Benützungsreglement Sporthalle Ochsenmatt (SRS 6.6-2) | 1 | as enacted, 17 November 2003 |
+| `6/6-6-3/` | Benützungsreglement Zentrum Schützenmatt (SRS 6.6-3) | 1 | one version (the oldest available), 30 January 2012 |
+| `6/6-6-4/` | Verordnung zur Benützung Mehrzweckraum Finstersee (SRS 6.6-4) | 1 | as enacted, 19 June 2023 |
+| `6/6-6-5/` | Verordnung zur Benützung des Spritzenhüslis (SRS 6.6-5) | 1 | as enacted, 1 January 2023 |
+| `7/7-1-1/` | Bauordnung (SRS 7.1-1) | 1 | as enacted, 5 April 2017 |
+| `7/7-1-2/` | Parkplatzreglement (SRS 7.1-2) | 1 | as enacted, 1 January 1999 |
+| `7/7-4-3-1/` | Abwasserreglement (SRS 7.4.3-1) | 1 | as enacted, 1 January 2003 |
+| `7/7-6-1-strassenreglement/` | Reglement über Strassen und Wege (SRS 7.6-1) | 1 | as enacted, 15 January 2009 |
+| `7/7-7-1/` | Reglement betreffend das Dauerparkieren auf gemeindlichen Strassen und Plätzen (SRS 7.7-1) | 1 | as enacted, 19 June 1978 |
+| `8/8-1-1/` | Verordnung zum Reglement über die familienergänzende Kinderbetreuung (SRS 8.1-1) | 1 | as enacted, 1 August 2026 |
+| `8/8-1-2-kinderbetreuungsreglement/` | Reglement über die familienergänzende Kinderbetreuung (SRS 8.1-2) | 1 | as enacted, 1 January 2026 |
+| `8/8-1-3/` | Verordnung über die Beiträge an ungedeckte Aufenthaltskosten in der Langzeitpflege (SRS 8.1-3) | 1 | as enacted, 1 January 2026 |
+| `8/8-2-1/` | Bestattungs- und Friedhofreglement (SRS 8.2-1) | 1 | as enacted, 1 January 2026 |
+| `8/8-2-2/` | Verordnung zum Bestattungs- und Friedhofreglement (SRS 8.2-2) | 1 | as enacted, 1 January 2026 |
+| `8/8-3-1/` | Reglement über das Halten von Hunden und die Erhebung der Hundesteuer (SRS 8.3-1) | 1 | as enacted, 1 January 2025 |
+| `9/9-4-1/` | Reglement zur Erhebung einer Beherbergungsabgabe (SRS 9.4-1) | 1 | as enacted, 1 January 2015 |
+| `9/9-5-1/` | Festlegung der Freinächte (SRS 9.5-1) | 1 | as enacted, 25 October 2004 |
 
 ## Source
 
