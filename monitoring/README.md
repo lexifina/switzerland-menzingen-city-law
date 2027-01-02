@@ -6,7 +6,7 @@
 
 Wie global-law jedes Land beobachtet: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). Diese Seite zeigt dasselbe nur für Menzingen: jedes Lesen einer amtlichen Quelle, wann, und was daraus folgte (Vorschriften hinzugefügt, geändert und entfernt). Maschinenlesbar in [data/checks/](../data/checks/) (JSON Lines, Schema `lexifina-check/1`), in `git log` als Commits mit `Kind: check` und Monat für Monat in [checks/](checks/).
 
-**Letzte Prüfung:** 2026-12-29 15:07 UTC, Menzingen: Systematische Sammlung (menzingen.tlex.ch): 0 Adressen gelesen; 0 hinzugefügt, 0 geändert, 0 entfernt; die Prüfung ist fehlgeschlagen; 0 nicht veröffentlicht, davon 0 ohne Grund.
+**Letzte Prüfung:** 2027-01-02 15:07 UTC, Menzingen: Systematische Sammlung (menzingen.tlex.ch): 0 Adressen gelesen; 0 hinzugefügt, 0 geändert, 0 entfernt; die Prüfung ist fehlgeschlagen; 0 nicht veröffentlicht, davon 0 ohne Grund.
 
 ## Quellen
 
@@ -18,6 +18,24 @@ Wie global-law jedes Land beobachtet: [global-law monitoring/](https://github.co
 
 | Beginn (UTC) | Quelle | Gelesen | Hinzugefügt | Geändert | Entfernt | Nicht veröffentlicht (ohne Grund) | Ergebnis | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2027-01-02 15:07](checks/2027-01.md#ch-lexwork-menzingen-city-20270102t150746z) | lexwork-menzingen-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2027-01-02 14:08](checks/2027-01.md#ch-lexwork-menzingen-city-20270102t140815z) | lexwork-menzingen-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2027-01-02 13:07](checks/2027-01.md#ch-lexwork-menzingen-city-20270102t130726z) | lexwork-menzingen-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2027-01-02 12:09](checks/2027-01.md#ch-lexwork-menzingen-city-20270102t120929z) | lexwork-menzingen-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2027-01-02 11:06](checks/2027-01.md#ch-lexwork-menzingen-city-20270102t110652z) | lexwork-menzingen-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2027-01-02 10:06](checks/2027-01.md#ch-lexwork-menzingen-city-20270102t100659z) | lexwork-menzingen-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2027-01-02 08:08](checks/2027-01.md#ch-lexwork-menzingen-city-20270102t080815z) | lexwork-menzingen-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2027-01-02 05:00](checks/2027-01.md#ch-lexwork-menzingen-city-20270102t050058z) | lexwork-menzingen-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2027-01-01 14:08](checks/2027-01.md#ch-lexwork-menzingen-city-20270101t140852z) | lexwork-menzingen-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2027-01-01 13:08](checks/2027-01.md#ch-lexwork-menzingen-city-20270101t130803z) | lexwork-menzingen-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2027-01-01 12:07](checks/2027-01.md#ch-lexwork-menzingen-city-20270101t120742z) | lexwork-menzingen-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2027-01-01 11:07](checks/2027-01.md#ch-lexwork-menzingen-city-20270101t110737z) | lexwork-menzingen-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2027-01-01 10:07](checks/2027-01.md#ch-lexwork-menzingen-city-20270101t100741z) | lexwork-menzingen-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2027-01-01 09:07](checks/2027-01.md#ch-lexwork-menzingen-city-20270101t090748z) | lexwork-menzingen-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2027-01-01 08:07](checks/2027-01.md#ch-lexwork-menzingen-city-20270101t080744z) | lexwork-menzingen-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2027-01-01 05:20](checks/2027-01.md#ch-lexwork-menzingen-city-20270101t052004z) | lexwork-menzingen-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-31 11:10](checks/2026-12.md#ch-lexwork-menzingen-city-20261231t111036z) | lexwork-menzingen-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-31 05:17](checks/2026-12.md#ch-lexwork-menzingen-city-20261231t051746z) | lexwork-menzingen-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
 | [2026-12-29 15:07](checks/2026-12.md#ch-lexwork-menzingen-city-20261229t150732z) | lexwork-menzingen-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
 | [2026-12-29 14:07](checks/2026-12.md#ch-lexwork-menzingen-city-20261229t140739z) | lexwork-menzingen-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
 | [2026-12-29 13:07](checks/2026-12.md#ch-lexwork-menzingen-city-20261229t130732z) | lexwork-menzingen-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
@@ -126,10 +144,6 @@ Wie global-law jedes Land beobachtet: [global-law monitoring/](https://github.co
 | [2026-12-06 06:27](checks/2026-12.md#ch-lexwork-menzingen-city-20261206t062757z) | lexwork-menzingen-city | 14 | 0 | 0 | 0 | 0 (0) | keine Änderung `verify-differ` | — |
 | [2026-12-05 06:18](checks/2026-12.md#ch-lexwork-menzingen-city-20261205t061815z) | lexwork-menzingen-city | 15 | 0 | 0 | 0 | 0 (0) | keine Änderung `verify-differ` | — |
 | [2026-12-04 06:24](checks/2026-12.md#ch-lexwork-menzingen-city-20261204t062402z) | lexwork-menzingen-city | 15 | 0 | 0 | 0 | 0 (0) | keine Änderung `verify-differ` | — |
-| [2026-12-03 06:20](checks/2026-12.md#ch-lexwork-menzingen-city-20261203t062010z) | lexwork-menzingen-city | 15 | 0 | 0 | 0 | 0 (0) | keine Änderung `verify-differ` | — |
-| [2026-12-02 06:30](checks/2026-12.md#ch-lexwork-menzingen-city-20261202t063016z) | lexwork-menzingen-city | 15 | 0 | 0 | 0 | 0 (0) | keine Änderung `verify-differ` | — |
-| [2026-12-01 06:57](checks/2026-12.md#ch-lexwork-menzingen-city-20261201t065711z) | lexwork-menzingen-city | 15 | 0 | 0 | 0 | 0 (0) | keine Änderung `verify-differ` | — |
-| [2026-11-30 06:59](checks/2026-11.md#ch-lexwork-menzingen-city-20261130t065902z) | lexwork-menzingen-city | 16 | 0 | 0 | 0 | 1 (0) | keine Änderung `verify-differ` | — |
 
 ## Selbst prüfen
 
